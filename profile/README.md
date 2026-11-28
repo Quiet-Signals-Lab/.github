@@ -8,4 +8,3 @@ Follow our work:
 
 [![Website](https://img.shields.io/badge/Website-QUIET%20SIGNALS%20LAB-6b7280?style=for-the-badge&logo=google-chrome&logoColor=white)](https://quietsignalslab.com)
 
-Quiet Signals Lab is a sole proprietorship owned by Alex Hepburn. We are based in the Netherlands.
